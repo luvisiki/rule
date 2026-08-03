@@ -34,3 +34,5 @@ payload:
  # istation
  - DOMAIN-SUFFIX,imagetasks.com
  - DOMAIN-SUFFIX,ozon.ru
+ # stun服务器直接直连
+ - DOMAIN-REGEX,^stun\..+,DIRECT
