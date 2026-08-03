@@ -1,2 +1,3 @@
 payload:
   - PROCESS-NAME-REGEX,.*Speedtest.*
+  - PROCESS-NAME-REGEX,.*lucky.*
