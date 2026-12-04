@@ -5,6 +5,7 @@ payload:
  - DOMAIN-SUFFIX,asustor.com
  - DOMAIN-SUFFIX,changeip.com
  - DOMAIN-SUFFIX,bbs.acgrip.com
+ - DOMAIN-SUFFIX,luvisiki.top
  # plex走直连设置
  - DOMAIN,v4.plex.tv
  - DOMAIN-SUFFIX,amazonaws.com
